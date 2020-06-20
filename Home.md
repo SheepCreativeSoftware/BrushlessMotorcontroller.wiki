@@ -3,9 +3,21 @@ Willkommen im Wiki des Projekts!
 Hier findest du die Schritt-für-Schritt-Anleitung:
 
 [1. Download, Installation und erste Einrichtung](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/1.-Download,-Installation-und-erste-Einrichtung)
+
 [2. Download des Projekts](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/2.-Download-des-Projekts)
+
 [3. Projekt konfigurieren](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/3.-Projekt-konfigurieren)
+
 [4. Herunterladen auf den Arduino](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/4.-Herunterladen-auf-den-Arduino)
+
 [5. Der Schaltplan](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/5.-Der-Schaltplan)
+
 [6. Debugging Funktionen](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/6.-Debugging-Funktionen)
+
 [7. Anpassen der Pins für andere Arduinos](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/7.-Anpassen-der-Pins-f%C3%BCr-andere-Arduinos)
+
+## Beschreibung
+
+
+Display Darstellung im Testaufbau:
+![Testaufbau](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/blob/master/Images/Testaufbau.jpg?raw=true)
