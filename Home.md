@@ -19,6 +19,11 @@ Hier findest du die Schritt-für-Schritt-Anleitung:
 ## Beschreibung
 Grundsätzliche Funktion des BrushlessMotorcontroller 
 
+
+## Verwendete Hardware
+
+
+## Bilder und Videos
 Display Darstellung im Testaufbau:
 ![Testaufbau](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/blob/master/Images/Testaufbau.jpg?raw=true)
 
