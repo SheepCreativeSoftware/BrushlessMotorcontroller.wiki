@@ -46,10 +46,10 @@ Die Initialisierung ist abgeschlossen.
 * Diverse Widerstände und Taster ([Siehe Schaltplan](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/5.-Der-Schaltplan))
 ***
 ## Bilder und Videos
-Display Darstellung im Testaufbau:
+Display Darstellung im Testaufbau mit einem Servo:
 ![Testaufbau](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/blob/master/Images/Testaufbau.jpg?raw=true)
 
-Video zum Testaufbau:
+Video zum Testaufbau mit einem Servo:
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=33eDtuQwI4g
 " target="_blank"><img src="http://img.youtube.com/vi/33eDtuQwI4g/0.jpg" 
 alt="Motorsteller Teil 2 mit Display | Test mit Servo" width="240" height="180" border="10" /></a>
