@@ -13,7 +13,8 @@ Hier findest du die Schritt-für-Schritt-Anleitung:
 [5. Der Schaltplan](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/5.-Der-Schaltplan)
 
 [6. Debugging Funktionen](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/6.-Debugging-Funktionen)
-⋅⋅* [7. Anpassen der Pins für andere Arduinos](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/7.-Anpassen-der-Pins-f%C3%BCr-andere-Arduinos)
+
+[7. Anpassen der Pins für andere Arduinos](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/7.-Anpassen-der-Pins-f%C3%BCr-andere-Arduinos)
 
 ## Beschreibung
 Grundsätzliche Funktion des BrushlessMotorcontroller 
