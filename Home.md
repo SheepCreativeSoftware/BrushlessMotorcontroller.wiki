@@ -1,7 +1,7 @@
 Willkommen im Wiki des Projekts!
 ***
 [Beschreibung](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki#beschreibung)<br/>
-[Verwendete Hardware](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki#verwendete-hardware)
+[Verwendete Hardware](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki#verwendete-hardware)<br/>
 [Bilder und Videos](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki#bilder-und-videos)
 
 Hier findest du die Schritt-für-Schritt-Anleitung:
