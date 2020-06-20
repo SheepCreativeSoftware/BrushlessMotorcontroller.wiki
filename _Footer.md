@@ -1,5 +1,6 @@
 BrushlessMotorcontroller
 Date: 20.06.2020 | 19:31
+
 <Motorcontroller um einen Regler mit Brushlessmotor anzusteuern und per Tastendruck die Drehzahl zu verändern>
 Copyright (C) 2020 Marina Egner <info AT sheepindustries DOT de>
 
