@@ -2,8 +2,7 @@ Willkommen im Wiki des Projekts!
 
 Hier findest du die Schritt-für-Schritt-Anleitung:
 
-[1. Download, Installation und erste Einrichtung](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/1.-Download,-Installation-und-erste-Einrichtung)
-
+[1. Download, Installation und erste Einrichtung](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/1.-Download,-Installation-und-erste-Einrichtung)<br/>
 [2. Download des Projekts](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/2.-Download-des-Projekts)
 
 [3. Projekt konfigurieren](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/3.-Projekt-konfigurieren)
