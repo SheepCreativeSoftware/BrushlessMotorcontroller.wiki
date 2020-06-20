@@ -47,6 +47,7 @@ Die Initialisierung ist abgeschlossen.
 ***
 ## Bilder und Videos
 Display Darstellung im Testaufbau mit einem Servo:
+
 ![Testaufbau](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/blob/master/Images/Testaufbau.jpg?raw=true)
 
 Video zum Testaufbau mit einem Servo:
