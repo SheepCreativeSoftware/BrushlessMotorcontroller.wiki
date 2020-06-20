@@ -21,3 +21,8 @@ Grundsätzliche Funktion des BrushlessMotorcontroller
 
 Display Darstellung im Testaufbau:
 ![Testaufbau](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/blob/master/Images/Testaufbau.jpg?raw=true)
+
+Video zum Testaufbau:
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank"><img src="https://www.youtube.com/embed/33eDtuQwI4g" 
+alt="Video" width="240" height="180" border="10" /></a>
