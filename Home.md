@@ -17,7 +17,7 @@ Hier findest du die Schritt-für-Schritt-Anleitung:
 [7. Anpassen der Pins für andere Arduinos](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/wiki/7.-Anpassen-der-Pins-f%C3%BCr-andere-Arduinos)
 
 ## Beschreibung
-
+Grundsätzliche Funktion des BrushlessMotorcontroller 
 
 Display Darstellung im Testaufbau:
 ![Testaufbau](https://github.com/SheepCreativeSoftware/BrushlessMotorcontroller/blob/master/Images/Testaufbau.jpg?raw=true)
